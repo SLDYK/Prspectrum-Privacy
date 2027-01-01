@@ -43,16 +43,21 @@
 <main>
 <h1>Prspectrum 隐私政策</h1>
 <p class="subtitle"><span style="color:#86909C">Privacy Policy</span></p>
-<p>更新日期：2027 年 1 月 1 日</p>
+<p>更新日期：2027 年 1 月 1 日（第 2 版）</p>
 <p>生效日期：2027 年 1 月 1 日</p>
 <p class="subtitle"><span style="color:#86909C">TeamPrspectrum（联系地址：中国广西壮族自治区南宁市，以下简称“我们”）系移动应用程序“Prspectrum”（以下简称“Prspectrum”）的开发者。我们非常重视保护用户（以下简称“您”）的个人信息和隐私。为呈现我们处理您个人信息的情况，我们特制定本《隐私政策》，我们承诺严格按照本隐私政策处理您的个人信息。</span></p>
 <p><span style="color:#C2410C">【我们在此提醒您】</span></p>
 <p>请您在使用 Prspectrum 前仔细阅读本政策。点击“同意并进入游戏”表示您同意我们按照本政策处理您的个人信息。如不同意，请点击“退出游戏”。</p>
-<p>请您知悉，本政策仅适用于我们通过 Prspectrum 向您提供服务所收集的信息，不适用于通过接入 Prspectrum 以向您提供产品或服务的第三方所收集的信息。</p>
+<p>本政策说明我们及接入的第三方 SDK 如何处理您的信息。第三方提供的服务还适用其自身的隐私政策，详见第五条。</p>
 <h2>一、我们如何收集和使用您的个人信息</h2>
-<p>为了向您提供更丰富和完整的功能，保障游戏的正常运行与账号安全，我们会收集您设备的以下信息：</p>
+<p><strong style="color:#C2410C">实名认证、防沉迷与可选的手机号登录</strong></p>
+<p>在需要实名认证的 Android 版本中，您同意本政策后，我们才会启动易玩（上海）网络科技有限公司提供的 TapSDK 合规认证服务。未完成实名认证或未通过防沉迷校验，您将无法进入游戏。</p>
+<p>如您选择 TapTap 快速认证，TapTap 可在您授权后使用已有实名信息完成核验。若需登录或注册 TapTap 账号，TapTap 会通过登录页面收集您主动输入的手机号码（电话号码）和短信验证码，用于验证号码归属、登录或注册。游戏不会自动读取本机号码或短信，也不直接接收或保存上述输入内容。</p>
+<p>如您选择手动实名认证，TapSDK 会通过认证页面收集您填写的真实姓名、身份证件号码，用于身份核验和落实未成年人防沉迷要求。身份证件号码属于敏感个人信息，泄露可能导致身份冒用。请仅在确认认证页面和用途后提交。游戏接收认证结果，不直接保存您的姓名和证件号码。</p>
+<p>为关联同一玩家的认证记录，我们优先读取本地缓存或已有 TapTap 会话中的账号标识（OpenID）；没有可用的账号标识时，使用设备标识。我们将该标识缓存在本机，并提供给 TapSDK 用于实名认证和防沉迷校验。</p>
+<p>其他信息及用途如下：</p>
 <p>1. 设备信息与标识符</p>
-<p>我们可能会获取您的 Android ID、GAID，用于在提供登录服务时校验登录设备，保障您的账号安全。</p>
+<p>我们可能会获取您的 Android ID、GAID，用于识别设备、校验登录设备和保障账号安全。无可用账号标识时，游戏通过 Unity 获取基于 Android ID 生成的设备标识用于上述合规认证。</p>
 <p>在支持 OAID 的 Android 设备上，游戏可能通过第三方 SDK 调用设备接口读取 OAID（开放匿名设备标识符），用于识别和区分设备。</p>
 <p>2. 传感器信息</p>
 <p>我们可能会获取您的设备传感器信息，用于支持软件的正常运行及防作弊机制。</p>
@@ -72,15 +77,15 @@
 <p>为了向您提供更丰富和完整的功能，我们会使用下述第三方软件开发工具包（简称“SDK”）为您提供服务。SDK 的具体信息收集和使用情况请以 SDK 运营方的隐私政策或相关声明为准：</p>
 <p>SDK 名称：com.unity3d.player</p>
 <p>收集信息：获取 Android ID。</p>
-<p>使用目的：用于在提供登录服务时校验登录设备。</p>
+<p>使用目的：生成设备标识，用于关联认证记录。</p>
 <p>隐私政策链接：<a href="https://unity.cn/legal/china-privacy-policy" target="_blank" rel="noopener"><span style="color:#2F6FEB">https://unity.cn/legal/china-privacy-policy</span></a></p>
 <p>SDK 名称：com.unity3d.player</p>
 <p>收集信息：获取设备传感器信息。</p>
 <p>使用目的：用于支持软件正常运行。</p>
 <p>隐私政策链接：<a href="https://unity.cn/legal/china-privacy-policy" target="_blank" rel="noopener"><span style="color:#2F6FEB">https://unity.cn/legal/china-privacy-policy</span></a></p>
 <p>SDK 名称：TapSDK（易玩（上海）网络科技有限公司）</p>
-<p>收集信息：Android ID、GAID、设备传感器信息；在支持的 Android 设备上可能通过设备接口读取 OAID（开放匿名设备标识符）。</p>
-<p>使用目的：校验登录设备、支持软件正常运行。OAID 用于识别和区分设备。</p>
+<p>账号与认证：通过已有会话或游戏提供的 OpenID、设备标识关联认证记录。使用手机号登录或注册时，TapTap 通过登录页面收集您输入的手机号码（电话号码）和短信验证码，用于账号验证、登录或注册；手动实名时通过认证页面收集真实姓名、身份证件号码，用于实名认证和防沉迷。详见第一条。</p>
+<p>设备与网络：通过系统接口获取系统版本、设备型号、CPU、内存信息、Android ID、网络类型和连接状态，用于兼容性检查、问题定位和联网认证。可能获取 GAID、设备传感器信息，用于校验登录设备、支持软件正常运行；在支持的 Android 设备上可能读取 OAID（开放匿名设备标识符），用于识别和区分设备。</p>
 <p>隐私政策链接：<a href="https://developer.taptap.cn/docs/sdk/start/agreement/" target="_blank" rel="noopener"><span style="color:#2F6FEB">https://developer.taptap.cn/docs/sdk/start/agreement/</span></a></p>
 <p>如您通过应用商店下载本游戏，应用商店可能会依据其自身隐私政策收集相关信息，该等行为与我们无关，请您查阅对应应用商店的隐私政策。</p>
 <h2>六、我们如何保护您的个人信息</h2>
